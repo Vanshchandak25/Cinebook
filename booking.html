@@ -1,0 +1,268 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CineBook | Book Tickets</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVIGATION BAR -->
+<nav class="navbar">
+
+    <div class="container">
+
+        <a class="navbar-brand" href="index.html">
+            CINEBOOK
+        </a>
+
+        <div class="navbar-nav flex-row">
+            <a class="nav-link" href="index.html">Home</a>
+            <a class="nav-link" href="booking.html">Book Tickets</a>
+        </div>
+
+    </div>
+
+</nav>
+
+<!-- PAGE HEADING -->
+<div class="container my-5">
+
+    <h2 class="text-center">
+        Book Your Movie Tickets
+    </h2>
+
+    <p class="text-center text-secondary">
+        Choose your movie and enjoy the cinema experience.
+    </p>
+
+</div>
+
+<!-- BOOKING CONTENT -->
+<div class="container mb-5">
+
+    <div class="row g-4">
+
+        <!-- BOOKING FORM -->
+        <div class="col-lg-7">
+
+            <div class="booking-card">
+
+                <h4 class="mb-4">Movie Booking Details</h4>
+
+                <form>
+
+                    <!-- MOVIE -->
+                    <div class="mb-3">
+
+                        <label class="form-label">
+                            Select Movie
+                        </label>
+
+                        <select class="form-select">
+                            <option>Avengers</option>
+                            <option>Inception</option>
+                            <option>Interstellar</option>
+                            <option>Joker</option>
+                        </select>
+
+                    </div>
+
+                    <!-- THEATRE -->
+                    <div class="mb-3">
+
+                        <label class="form-label">
+                            Select Theatre
+                        </label>
+
+                        <select class="form-select">
+                            <option>PVR Cinemas</option>
+                            <option>Cinepolis</option>
+                            <option>INOX Cinemas</option>
+                        </select>
+
+                    </div>
+
+                    <!-- DATE -->
+                    <div class="mb-3">
+
+                        <label class="form-label">
+                            Select Date
+                        </label>
+
+                        <input type="date" class="form-control">
+
+                    </div>
+
+                    <!-- SHOW TIME -->
+                    <div class="mb-3">
+
+                        <label class="form-label">
+                            Select Showtime
+                        </label>
+
+                        <select class="form-select">
+                            <option>10:00 AM</option>
+                            <option>1:00 PM</option>
+                            <option>4:00 PM</option>
+                            <option>7:00 PM</option>
+                        </select>
+
+                    </div>
+
+                    <!-- TICKETS -->
+                    <div class="mb-3">
+
+                        <label class="form-label">
+                            Number of Tickets
+                        </label>
+
+                        <select class="form-select">
+                            <option>1 Ticket</option>
+                            <option>2 Tickets</option>
+                            <option>3 Tickets</option>
+                            <option>4 Tickets</option>
+                            <option>5 Tickets</option>
+                        </select>
+
+                    </div>
+
+                    <hr class="border-secondary">
+
+                    <h4 class="mb-3">Customer Information</h4>
+
+                    <!-- NAME -->
+                    <div class="mb-3">
+
+                        <label class="form-label">
+                            Full Name
+                        </label>
+
+                        <input type="text"
+                               class="form-control"
+                               placeholder="Enter your name">
+
+                    </div>
+
+                    <!-- EMAIL -->
+                    <div class="mb-3">
+
+                        <label class="form-label">
+                            Email Address
+                        </label>
+
+                        <input type="email"
+                               class="form-control"
+                               placeholder="Enter your email">
+
+                    </div>
+
+                    <!-- MOBILE -->
+                    <div class="mb-4">
+
+                        <label class="form-label">
+                            Mobile Number
+                        </label>
+
+                        <input type="tel"
+                               class="form-control"
+                               placeholder="Enter mobile number">
+
+                    </div>
+
+                    <button type="button"
+                            class="btn btn-book w-100">
+                        Confirm Booking (Demo)
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+        <!-- BOOKING SUMMARY -->
+        <div class="col-lg-5">
+
+            <div class="booking-card">
+
+                <h4 class="mb-4">Booking Summary</h4>
+
+                <div class="price-box">
+
+                    <h5>Avengers</h5>
+
+                    <p class="text-secondary">
+                        Action | Adventure
+                    </p>
+
+                    <hr class="border-secondary">
+
+                    <p>Theatre: PVR Cinemas</p>
+
+                    <p>Date: Sample Date</p>
+
+                    <p>Showtime: 7:00 PM</p>
+
+                    <p>Tickets: 2</p>
+
+                    <hr class="border-secondary">
+
+                    <p>Ticket Price: ₹200</p>
+
+                    <p>Quantity: 2</p>
+
+                    <hr class="border-secondary">
+
+                    <h5 class="total-price">
+                        Total Amount: ₹400
+                    </h5>
+
+                </div>
+
+                <p class="text-secondary mt-3">
+                    This is a sample booking summary
+                    for demonstration purposes.
+                </p>
+
+                <a href="index.html"
+                   class="btn btn-outline-light w-100 mt-2">
+                    Back to Home
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+
+    <h5>CINEBOOK</h5>
+
+    <p class="mb-0">
+        Your Movies. Your Show. Your Tickets.
+    </p>
+
+    <p class="mb-0">
+        © 2026 CineBook. All Rights Reserved.
+    </p>
+
+</footer>
+
+</body>
+</html>

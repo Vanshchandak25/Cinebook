@@ -1,0 +1,197 @@
+
+/* GENERAL SETTINGS */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #101014;
+    color: white;
+}
+
+/* NAVBAR */
+.navbar {
+    background-color: #19191f;
+    padding: 15px 0;
+    border-bottom: 1px solid #303038;
+}
+
+.navbar-brand {
+    color: #f84464 !important;
+    font-size: 27px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.nav-link {
+    color: white !important;
+    margin-left: 18px;
+}
+
+.nav-link:hover {
+    color: #f84464 !important;
+}
+
+/* HERO SECTION */
+.hero {
+    background: linear-gradient(90deg, #101014, #29202a);
+    padding: 75px 20px;
+    border-radius: 12px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    font-weight: bold;
+}
+
+.hero p {
+    color: #c5c5cc;
+    font-size: 17px;
+}
+
+/* BUTTONS */
+.btn-book {
+    background-color: #f84464;
+    color: white;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 6px;
+}
+
+.btn-book:hover {
+    background-color: #d92e50;
+    color: white;
+}
+
+/* SEARCH */
+.search-section {
+    background-color: #19191f;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.form-control,
+.form-select {
+    background-color: #25252d;
+    color: white;
+    border: 1px solid #44444d;
+}
+
+.form-control::placeholder {
+    color: #b0b0b8;
+}
+
+.form-control:focus,
+.form-select:focus {
+    background-color: #25252d;
+    color: white;
+    border-color: #f84464;
+    box-shadow: 0 0 0 0.2rem rgba(248, 68, 100, 0.2);
+}
+
+/* MOVIE CARDS */
+.section-title {
+    font-size: 27px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.movie-card {
+    background-color: #1b1b22;
+    color: white;
+    border: 1px solid #303038;
+    border-radius: 10px;
+    overflow: hidden;
+    height: 100%;
+    transition: 0.3s;
+}
+
+.movie-card:hover {
+    transform: translateY(-6px);
+    border-color: #f84464;
+}
+
+.movie-card img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+}
+
+.movie-card .card-body {
+    padding: 17px;
+}
+
+.movie-card h5 {
+    font-weight: bold;
+}
+
+.movie-info {
+    color: #b9b9c2;
+    font-size: 14px;
+}
+
+.rating {
+    color: #ffc857;
+    font-size: 14px;
+}
+
+/* BOOKING PAGE */
+.booking-card {
+    background-color: #1b1b22;
+    border: 1px solid #303038;
+    border-radius: 12px;
+    padding: 25px;
+}
+
+.booking-card h4 {
+    color: #f84464;
+    font-weight: bold;
+}
+
+.booking-card label {
+    color: #e4e4e8;
+}
+
+.price-box {
+    background-color: #29202a;
+    border: 1px solid #50313c;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.total-price {
+    color: #f84464;
+    font-weight: bold;
+}
+
+/* FOOTER */
+footer {
+    background-color: #19191f;
+    border-top: 1px solid #303038;
+    color: #b9b9c2;
+    text-align: center;
+    padding: 22px;
+    margin-top: 50px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 576px) {
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .movie-card img {
+        height: 280px;
+    }
+
+    .navbar-brand {
+        font-size: 22px;
+    }
+
+    .nav-link {
+        margin-left: 5px;
+        font-size: 13px;
+    }
+}
